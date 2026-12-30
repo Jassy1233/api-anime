@@ -10,5 +10,6 @@ import { Genero } from '../generos/entities/genero.entity.js';
   imports: [TypeOrmModule.forFeature([Anime, Genero]), GenerosModule],
   controllers: [AnimeController],
   providers: [AnimeService],
+  exports: [AnimeService]
 })
 export class AnimeModule {}

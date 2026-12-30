@@ -13,8 +13,8 @@ export interface Datum {
 }
 
 export interface Attributes {
-    createdAt:           Date;
-    updatedAt:           Date;
+    createdAt:           string;
+    updatedAt:           string;
     slug:                string;
     synopsis:            string;
     description:         string;
@@ -26,8 +26,8 @@ export interface Attributes {
     ratingFrequencies:   { [key: string]: string };
     userCount:           number;
     favoritesCount:      number;
-    startDate:           Date;
-    endDate:             Date;
+    startDate:           string;
+    endDate:             string;
     nextRelease:         null;
     popularityRank:      number;
     ratingRank:          number;

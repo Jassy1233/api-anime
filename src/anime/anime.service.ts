@@ -39,12 +39,16 @@ export class AnimeService {
     }
   }
 
-  findAll() {
-    return `This action returns all anime`;
+  async findAll() {
+    const result = await this.animeRepository.find()
+
+    return result
   }
 
-  findOne(id: number) {
-    return `This action returns a #${id} anime`;
+  async findOne(id: string) {
+    const result = await this.animeRepository.findOneBy({id})
+
+    return result
   }
 
   update(id: number, updateAnimeDto: UpdateAnimeDto) {
